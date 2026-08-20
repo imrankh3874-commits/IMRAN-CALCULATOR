@@ -1,0 +1,6 @@
+{
+  "name": "AI Scientific Calculator",
+  "description": "Smart scientific calculator for arithmetic operations, scientific functions, natural language math problem solving, and step-by-step reasoning powered by Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
